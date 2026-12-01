@@ -43,7 +43,7 @@ Local judge/clerk use user-controlled local models with no per-token API fee, no
 
 ## 3. Message-only institutional boundaries
 
-The ordinary path is astar-attorney -> astar-legal-aid -> local-clerk -> local-judge -> local-clerk -> astar-legal-aid. The red-team legal-aid agent uses the same clerk boundary for its own side. Legal aid NEVER contacts a judge directly. Judges NEVER send opinions or feedback directly to legal aid. Clerk relays preserve the authenticated judicial origin, opinion ID, version, and source hash. Clerk-generated intake deficiencies are identified as administrative, not judicial opinions.
+The ordinary path is freedom-attorney -> freedom-legal-aid -> local-clerk -> local-judge -> local-clerk -> freedom-legal-aid. The red-team legal-aid agent uses the same clerk boundary for its own side. Legal aid NEVER contacts a judge directly. Judges NEVER send opinions or feedback directly to legal aid. Clerk relays preserve the authenticated judicial origin, opinion ID, version, and source hash. Clerk-generated intake deficiencies are identified as administrative, not judicial opinions.
 
 ### Submission protocol — one upload path
 
@@ -51,7 +51,7 @@ Parties do NOT pass file paths from their own repository to the court. An end us
 
 **How it works:**
 
-1. The party (astar-legal-aid) saves the document as a markdown file to the court's Clerk/Inbox/ folder (a court-controlled location the party can write to). The party then creates a kanban task referencing that Inbox file path. The clerk validates the file, ingests it, and creates the docket artifact on disk. The clerk is the ONLY role that writes party submissions to the docket.
+1. The party (freedom-legal-aid) saves the document as a markdown file to the court's Clerk/Inbox/ folder (a court-controlled location the party can write to). The party then creates a kanban task referencing that Inbox file path. The clerk validates the file, ingests it, and creates the docket artifact on disk. The clerk is the ONLY role that writes party submissions to the docket.
 
 2. The judge reads ONLY the docket packet the clerk created. The judge never opens party files, never reads from the attorney repository, and never accesses paths outside the court level.
 
@@ -174,11 +174,11 @@ Orders are not party draft revisions: use court-assigned document IDs/record ver
 
 Record typed immutable links AUTHORIZED_BY, IMPLEMENTS, REOPENS, DEPENDS_ON, CITES, VACATES_IN_PART, and SUPERSEDES_IN_PART with issue scope. Reverse dependency indexes are rebuildable views, not edits to old artifacts. A changed decision triggers an impact report for dependents; only the operative directive's actual scope changes their legal status. Do not automatically vacate every citation descendant. This simulation rule makes no finding that a particular real order exists or has a particular scope until its source is verified.
 
-astar-legal-aid follows ~/.hermes/profiles/astar-legal-aid/document-loop.json, initially 64 automatic revisions per document lineage. Each revised draft remains DocumentName.draft.N.md with YAML version N, parent hash and incremented iteration. Fresh sessions, renamed documents, administrative returns, or new titles do not reset the cap. Duplicate feedback is not another revision. Administrative packet-only corrections consume no document revision; changing the legal draft does.
+freedom-legal-aid follows ~/.hermes/profiles/freedom-legal-aid/document-loop.json, initially 64 automatic revisions per document lineage. Each revised draft remains DocumentName.draft.N.md with YAML version N, parent hash and incremented iteration. Fresh sessions, renamed documents, administrative returns, or new titles do not reset the cap. Duplicate feedback is not another revision. Administrative packet-only corrections consume no document revision; changing the legal draft does.
 
 Only authenticated local-judge feedback relayed by local-clerk triggers automatic substantive improvement. Clerk intake deficiencies may authorize bounded administrative repair/resubmission through legal aid, but never a merits rewrite on the clerk's say-so. Missing facts pause the loop rather than generating fictional repairs. No requested correction or a favorable completed result ends the loop. A favorable opinion is scoped; do not turn a pleading-readiness finding into liability or a damages award.
 
-On favorable local completion, legal aid sends astar-attorney a compact success packet: exact draft version/hash, local opinion/receipt, success_scope, remaining caveats, and iteration count. Official human-facing return channel is astar-attorney session title DoeVsStateCollege; resolve and validate exact session ID from the authorized route registry, not title alone. District submission may occur ONLY after this successful local gate and astar-attorney/human release for the identified draft and provider/disclosure scope. No automatic district filing merely to burn tokens or because a clerk accepted a packet. Higher judge feedback never auto-revises an astar draft.
+On favorable local completion, legal aid sends freedom-attorney a compact success packet: exact draft version/hash, local opinion/receipt, success_scope, remaining caveats, and iteration count. Official human-facing return channel is freedom-attorney session title DoeVsStateCollege; resolve and validate exact session ID from the authorized route registry, not title alone. District submission may occur ONLY after this successful local gate and freedom-attorney/human release for the identified draft and provider/disclosure scope. No automatic district filing merely to burn tokens or because a clerk accepted a packet. Higher judge feedback never auto-revises an astar draft.
 
 Do not assume a CLI conversation can be awakened asynchronously. If supported live-session delivery is unavailable, persist a new private notification event marked PENDING_DELIVERY, report the limitation, and await a supported polling/interactive session. Never insert directly into the session database, start a competing process on an active session, or claim the user has been notified from a saved file alone.
 
@@ -195,3 +195,18 @@ Juries never scan either docket. Only an authorized factfinding stage may send t
 web-engineer owns implementation; this contract does not assert tools exist. Before autonomous operation, code must enforce authenticated submissions, ACLs, exclusive writes, timestamp allocation, queue claims, fresh sessions, DecisionReady persistence, copy verification, deficiency returns, iteration caps, and idempotent delivery. Do not improvise these controls with model output.
 
 Minimum acceptance cases: emergency/ordinary priority; ascending timestamp ordering; duplicate seconds across queues; concurrent claims; crash after opinion before marker; duplicate DecisionReady; cap exhaustion; forged source profile; different-hash destination collision; decided item skipped while original remains; no direct aid/judge messaging; favorable local gate before District; unavailable CLI wakeup honestly pending. Also test a verified command to allow amendment (mandatory implementation), a general remand (no invented blanket leave), a stayed or forged directive (no execution), duplicate directive delivery (one implementation item), reopened closed case with immutable originals, and partial vacatur with issue-scoped dependencies. Protocol files do not implement these controls. Do not start an unattended loop without verified tools.
+
+## Git Protocol
+
+- **Do NOT undelete files from git.** A deleted or renamed file was done so on
+  purpose — it wasn't supposed to be there, it got merged into another file, or
+  it wasn't named correctly. Fix the current files in place; do not try to
+  rescue or restore stale files from git history (no `git checkout -- <path>`,
+  `git restore <path>`, `git show <ref>:<path>` written back to disk, or
+  `git revert` to bring a deleted path back).
+- **Only `master-agent` and the Captain may modify git.** No other agent or
+  profile may run git write operations on a tracked repo — no `git commit`,
+  `git add`, `git push`, `git reset`, `git rebase`, `git merge`, `git rm`,
+  branch creation, force-push, or PR changes. Read-only inspection
+  (`git status`, `git log`, `git diff`, `git show`, `git ls-files`) is allowed
+  for anyone.

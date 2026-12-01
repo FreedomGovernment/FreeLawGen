@@ -3,7 +3,7 @@
  * CourtIterate — legal-aid document iteration. DETERMINISTIC, CREATE-ONLY.
  *
  * Why this exists (Captain directive, 2026-09-17):
- *   astar-legal-aid was doing DESTRUCTIVE edits (editing the markdown in place)
+ *   freedom-legal-aid was doing DESTRUCTIVE edits (editing the markdown in place)
  *   to increment a failed legal filing that a clerk/judge sent back for revision.
  *   We can't trust an LLM to increment the filename, and we need observability,
  *   so we keep a per-case log of the agentic workflow — "we can't lose our

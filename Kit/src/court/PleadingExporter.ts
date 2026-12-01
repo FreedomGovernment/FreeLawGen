@@ -167,6 +167,13 @@ export async function exportToPleadingPdf(mdPath: string, outPdfPath: string) {
         sections: [{
             properties: {
                 page: {
+                    // US Letter. Without this the DOCX carries no <w:pgSz>, and the
+                    // DOCX->PDF converter falls back to its locale default (A4 on a
+                    // non-US install), which is not a filing-size page for a US court.
+                    size: {
+                        width: convertInchesToTwip(8.5),
+                        height: convertInchesToTwip(11)
+                    },
                     margin: {
                         top: convertInchesToTwip(1),
                         bottom: convertInchesToTwip(1),

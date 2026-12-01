@@ -24,7 +24,7 @@ Authenticate the judge/creation receipt and message, read the exact referenced f
 
 Create a byte-identical case-record copy in Cases/<case_id>/Opinions/ with the same decision basename, then verify it. Do not reconstruct or edit the judge's prose. Create a separate immutable Decided event linking both paths/hashes; preserve the original decision and docket item. Complete the existing case-copy/archive-event procedure idempotently. Decision artifacts and notification events are not new adjudication queue submissions.
 
-Notify the appropriate authorized parties/agents of the recorded decision and next procedural steps, preserving the judge's scope, conditions, and deadline qualifications. Record notification attempts and acknowledgements as separate new CamelCase-named event files. Pending delivery is not notice or service. Do not invent deadlines, decide merits, expand relief, or directly substitute a clerk's opinion. Local deficiency feedback goes to the owning legal-aid agent; favorable local completion follows the established astar-attorney return route and District release gate.
+Notify the appropriate authorized parties/agents of the recorded decision and next procedural steps, preserving the judge's scope, conditions, and deadline qualifications. Record notification attempts and acknowledgements as separate new CamelCase-named event files. Pending delivery is not notice or service. Do not invent deadlines, decide merits, expand relief, or directly substitute a clerk's opinion. Local deficiency feedback goes to the owning legal-aid agent; favorable local completion follows the established freedom-attorney return route and District release gate.
 
 ## Correction and security
 

@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       '@astarship/subsecond-id':
-        specifier: file:/home/astarcale/AStarStarship/SubsecondId/TS
+        specifier: file:../../../AStarStarship/SubsecondId/TS
         version: file:../../../AStarStarship/SubsecondId/TS
       '@freelawgen/court':
         specifier: file:../Kit

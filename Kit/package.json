@@ -51,7 +51,7 @@
     "next": ">=14"
   },
   "devDependencies": {
-    "@astarship/subsecond-id": "file:/home/astarcale/AStarStarship/SubsecondId/TS",
+    "@astarship/subsecond-id": "file:../../../AStarStarship/SubsecondId/TS",
     "@types/markdown-it": "^14.2.0",
     "@types/markdown-it-footnote": "^3.0.4",
     "@types/node": "^24",

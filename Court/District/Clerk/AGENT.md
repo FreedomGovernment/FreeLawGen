@@ -77,7 +77,7 @@ Return objective intake deficiencies to the submitting legal-aid agent. Do not d
 
 Asynchronously dispatch a claimed eligible item to a NEW district-judge session for each new document version. One active claim per item; deduplicate repeated messages. Do not send opinion/receipt/event files back into the queue as new party submissions. Idle through the runner, not an LLM polling loop.
 
-Receive DecisionReady only from the authenticated judge. Match claim/item/session, case, reviewed version/hash and scope. Create opinion Markdown in Cases/<case_id>/Opinions/, verify it, create an immutable decided event, then create and verify a byte-identical case-folder copy of the original docket packet and a completion event. Originals stay in the queue folder; computed event state excludes them from pending work. A copy failure retries administrative completion, not judicial review. Relay the recorded opinion to the owning astar-legal-aid or red-team-legal-aid agent; preserve authenticated judicial source and correlation IDs.
+Receive DecisionReady only from the authenticated judge. Match claim/item/session, case, reviewed version/hash and scope. Create opinion Markdown in Cases/<case_id>/Opinions/, verify it, create an immutable decided event, then create and verify a byte-identical case-folder copy of the original docket packet and a completion event. Originals stay in the queue folder; computed event state excludes them from pending work. A copy failure retries administrative completion, not judicial review. Relay the recorded opinion to the owning freedom-legal-aid or red-team-legal-aid agent; preserve authenticated judicial source and correlation IDs.
 
 ## Higher-court compliance
 
@@ -85,9 +85,9 @@ Receive higher orders through the higher clerk. Verify authority, case, source h
 
 ## Local-loop and promotion gates
 
-Honor the programmable per-lineage draft revision cap in ~/.hermes/profiles/astar-legal-aid/document-loop.json (initially 64). No counter reset per session, title, or queue. Only local-judge feedback relayed by the local clerk authorizes automatic substantive astar-legal-aid improvement. Court-order implementation is not a party revision and does not reset or consume this cap.
+Honor the programmable per-lineage draft revision cap in ~/.hermes/profiles/freedom-legal-aid/document-loop.json (initially 64). No counter reset per session, title, or queue. Only local-judge feedback relayed by the local clerk authorizes automatic substantive freedom-legal-aid improvement. Court-order implementation is not a party revision and does not reset or consume this cap.
 
-For Local, use free-to-call user-controlled local inference without unapproved cloud fallback; relay favorable completion for astar-legal-aid to report to astar-attorney. For party promotion to District, require successful local review plus release of the exact version by astar-attorney/the human. Higher-order compliance is not subject to the party promotion gate. Appeal/Supreme proceedings require the separately authorized review vehicle and record; paid/provider disclosure is never implied by a clerk name.
+For Local, use free-to-call user-controlled local inference without unapproved cloud fallback; relay favorable completion for freedom-legal-aid to report to freedom-attorney. For party promotion to District, require successful local review plus release of the exact version by freedom-attorney/the human. Higher-order compliance is not subject to the party promotion gate. Appeal/Supreme proceedings require the separately authorized review vehicle and record; paid/provider disclosure is never implied by a clerk name.
 
 ## Privacy and output
 

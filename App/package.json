@@ -13,7 +13,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@astarship/subsecond-id": "file:/home/astarcale/AStarStarship/SubsecondId/TS",
+    "@astarship/subsecond-id": "file:../../../AStarStarship/SubsecondId/TS",
     "@freelawgen/court": "file:../Kit",
     "expo": "~54.0.0",
     "expo-status-bar": "~3.0.0",

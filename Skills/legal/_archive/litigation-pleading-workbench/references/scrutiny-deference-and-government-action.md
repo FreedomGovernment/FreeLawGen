@@ -1,0 +1,82 @@
+# Scrutiny, deference, and government action
+
+Use when a litigant links low evidentiary protection, administrative discretion, immunity, or public funding to unconstitutional state action. Preserve the functional analogy while testing each doctrinal link independently. Do not edit the pleading merely because the user is exploring the theory.
+
+## Procedure
+
+1. Identify the challenged act, actor, right, litigation stage, and requested remedy. State the user's actual objection in neutral terms before correcting terminology: for example, accepting an official's assertion as fact can undermine independent constitutional review.
+2. Retrieve the case-specific rationale locally first. Use `search_files` on Markdown descriptions to identify the relevant recommendation, adoption order, and appellate disposition; read useful summaries, then the exact surrounding passages. Search separately for ambiguity, clearly established law, motive, disruption, scrutiny, and deference. Do not infer the legal test from a party's paraphrase or an isolated keyword.
+3. Build a short rule-to-function map. Identify what was decided, what was assumed, and whether the court was testing allegations or adjudicating evidence. Check an appellate correction before researching broad analogies: the user's own disposition may address the alleged error more directly.
+4. Retrieve primary authority for the disputed doctrinal link. Distinguish the original doctrine from the decision limiting or overruling it, and read the retained qualifications rather than claiming all administrative discretion disappeared.
+5. Separate delegation, government-action attribution, immunity, and damages. Obtain the governing statute and the relevant financial or governance records only to the extent needed for the particular test.
+6. Deliver the supported connection, the unsupported equivalence, and a usable formulation preserving the requested protection. Cite exact local passages and public authorities. State the verification boundary; do not imply an amendment, preservation ruling, or present docket status was checked when it was not.
+
+## Rule-to-function map
+
+| Question | Inquiry | Avoid |
+|---|---|---|
+| What government interest and fit justify this restriction? | Applicable constitutional scrutiny or speech-specific test | Treating all speech cases as a single three-tier hierarchy |
+| Who must produce evidence and persuade the decision-maker about misconduct? | Allocation of production and persuasion burdens under the governing procedure | Inferring a burden reversal merely because a respondent must answer a charge |
+| How strongly must disputed facts be proved? | Quantum or standard of proof | Treating scrutiny as a numerical probability threshold or confusing proof strength with burden allocation |
+| Is an agency's factual finding supportable on review? | Applicable record-review standard | Equating substantial evidence with statutory-interpretation deference |
+| Who determines statutory meaning and delegated authority? | Independent interpretation and valid delegation | Calling policy ambiguity automatic constitutional permission |
+| Can this official face damages for the alleged violation? | Qualified immunity and clearly established law | Equating immunity with a holding that the conduct was lawful |
+| Is an entity an arm of a State? | Controlling circuit's institutional test | Inferring the answer from state action or funding percentage alone |
+| Is this challenged conduct attributable to federal or state government? | Conduct-specific governmental nexus | Treating receipt of grants or student aid as automatic federal-agency status |
+
+## Burden-allocation decision sequence
+
+1. Separate the restriction's factual predicate from its constitutional justification. A disputed disruptive effect, the importance of the government interest, and the fit of the restriction are different propositions.
+2. Identify the particular doctrine before assigning burdens. Conventional rational-basis review generally places a demanding challenge on the plaintiff; intermediate scrutiny changes both the required interest and fit and can place the burden of justification on the government. Strict scrutiny is not uniquely defined by the government bearing that burden.
+3. Preserve the plaintiff's obligations to establish the prerequisites of the claim and the applicable scrutiny test. Do not describe strict scrutiny as making the government disprove every element of the civil action.
+4. For alleged practical burden reversal, compare the actual policy with the charging notice, disclosed evidence, decision, and internal review. Plead administrative conduct as alleged and label the written-policy theory unverified when the text has not been obtained.
+5. Keep a pleading-stage refusal to credit a defendant's asserted justification separate from a finding that the justification is false. Use the ruling to explain procedural posture in analysis; keep standalone factual allegations independent of it when the user requests a fresh merits narrative.
+
+## Reviewing claims for heightened protection of Life, Liberty, and Property
+
+1. Start with the asserted constitutional interest and the government's challenged deprivation. Read the relevant Fifth or Fourteenth Amendment language and distinguish federal from state action; citing both clauses does not itself establish a separate Fifth Amendment claim against a state actor.
+2. Separate universal due-process coverage from a proposed uniform scrutiny tier or proof burden. Preserve the user's challenge to unequal protection of expressly protected interests, but do not represent that challenge as an already adopted holding. Distinguish an inaccurate description of precedent from a deliberate request to change the doctrine; treating both as drafting errors can erase the litigation objective.
+3. Retrieve the adverse primary passage before attributing the rule solely to a circuit court. Inspect Lingle v. Chevron U.S.A. Inc., 544 U.S. 528, 542–545: its takings holding rejects the substantially-advances formula, and its discussion addresses substantive-due-process scrutiny of government regulation. Do not turn that discussion into a holding that property lacks constitutional protection or that every administrative accusation is adequately proved. Primary text: https://www.law.cornell.edu/supremecourt/text/544/528
+4. Analyze requested procedural safeguards independently. Inspect Mathews v. Eldridge, 424 U.S. 319, 335 for the affected private interest, risk of erroneous deprivation, value of additional safeguards, and government interests. Connect the proposed safeguards to the severity of the deprivation and concrete sources of error; that framework does not automatically establish strict scrutiny or a clear-and-convincing burden. Primary text: https://www.law.cornell.edu/supremecourt/text/424/319
+5. Map the proposed protection to the claim and remedy without making all relief depend on the doctrinal extension. Preserve separate procedural, substantive, specific-right, and statutory theories where supported, along with the contention that the challenged conduct fails even the standard the court might otherwise apply. Explain the doctrinal distinction once and return to usable advocacy rather than repeatedly reciting adverse law.
+
+## Auditing a speech decision's actual reasoning
+
+1. Confirm author, document type, procedural stage, defendants' capacities, and remedies. Attribute a recommendation to its author; inspect the adopting order before attributing its entire rationale to the district judge. For a bounded review, identify unseen orders rather than expanding into a whole-case audit without need.
+2. Create a disposition map for each claim: immunity, insufficient allegations, alternative merits reasoning, and issues expressly assumed or left unresolved. An immunity holding can coexist with an assumed violation; absence of scrutiny does not alone refute a dispositive immunity ground. Preserve all independent grounds in any proposed critique.
+3. Search for the scrutiny labels, then read the functional analysis: interest, fit, alternatives, forum, disruption, and protected expression. Report separately whether the court named a test, applied its elements without naming it, or never reached it. Do not relabel nonpublic-forum reasonableness and viewpoint neutrality as ordinary rational-basis review, or treat a forum citation as a completed forum classification.
+4. Map burdens by proposition and stage: pleading a plausible claim; proving protected activity and causation; a same-decision defense; government justification for the restriction; and clearly established law for damages immunity. Verify the applicable retaliation framework before describing burden shifting. Do not demand trial proof from a complaint or transfer the government's justification burden to the plaintiff merely because the plaintiff initiated suit.
+5. Inventory the material actually cited for each factual justification. Separate allegations, quoted official assertions, admissions, incorporated records, and adjudicated evidence. Alleging that an official called speech disruptive does not necessarily admit disruption. Describe absent evidentiary analysis as absent from the reviewed decision, not as proof that no evidence exists anywhere in the record.
+6. Distinguish completed disruption from a fact-supported reasonable forecast before challenging a speech restriction. When Tinker applies, do not demand a shutdown or completed harm as an indispensable prerequisite; identify the justification actually invoked, its contemporaneous factual basis, and why it does or does not satisfy the applicable test. Preserve the distinction between unsupported apprehension and a supported prediction. Retrieve Tinker v. Des Moines, 393 U.S. 503, 509, 514, and check its application in the relevant educational setting: https://www.law.cornell.edu/supremecourt/text/393/503
+7. Compare the court's framing of the right with the strongest supported alternative. Check controlling adult-university speech authority before relying on high-school discipline analogies; distinguish political expression, disapproved vulgarity, targeted communications, forum restrictions, threats, and actual disruption. Do not make political-party hostility a necessary substitute for causation where the alleged punishment is for protected expression itself. Verify personal involvement and the actual pleaded connection independently.
+8. Address doctrinal-development concerns as structural arguments, not evidence of personal misconduct. Explain how deciding only clearly established law may leave constitutional merits unresolved, while acknowledging the authorized discretion to do so. End with the precise supported criticism, the defendant's strongest distinction, and the verification boundary.
+
+Relevant primary authorities to retrieve and check before use:
+
+- Pearson v. Callahan, 555 U.S. 223: discretionary sequencing of qualified-immunity questions and the tradeoff with developing constitutional precedent. https://www.law.cornell.edu/supct/html/07-751.ZO.html
+- Papish v. Board of Curators, 410 U.S. 667: university punishment for offensive expression versus permissible regulation of distribution; do not assume publication distribution and directed administrative email are interchangeable. https://www.law.cornell.edu/supremecourt/text/410/667
+- Perry Education Ass'n v. Perry Local Educators' Ass'n, 460 U.S. 37: forum-specific reasonableness and viewpoint limits. https://www.law.cornell.edu/supremecourt/text/460/37
+- Ward v. Rock Against Racism, 491 U.S. 781, and McCullen v. Coakley, 573 U.S. 464: content-neutral time, place, and manner justification and narrow tailoring; do not turn narrow tailoring into a universal least-restrictive-means requirement. https://www.law.cornell.edu/supremecourt/text/491/781 and https://www.law.cornell.edu/supremecourt/text/12-1168
+- Mt. Healthy City School District Board of Education v. Doyle, 429 U.S. 274: protected conduct, motivating role, and same-decision proof; verify how the controlling circuit applies the framework to the specific claim and stage. https://www.law.cornell.edu/supremecourt/text/429/274
+
+## Authority checkpoints
+
+- Loper Bright Enterprises v. Raimondo, 603 U.S. 369: verify the independent-judgment requirement and its recognition of actual delegations within constitutional limits. Its overruling of Chevron does not establish strict scrutiny for every administrative decision or a universal proof burden. Primary text: https://www.law.cornell.edu/supremecourt/text/22-451
+- Turner Broadcasting System, Inc. v. FCC, 512 U.S. 622: inspect the content-neutral speech framework and the requirement to establish real rather than conjectural harms. Use this to test unsupported justifications under the relevant lesser standard without abandoning a strict-scrutiny argument. Primary text: https://www.law.cornell.edu/supremecourt/text/512/622
+- United States v. Virginia, 518 U.S. 515, 533: the demanding burden of justification rests on the State in the sex-classification context; this illustrates why government-borne justification is not exclusive to strict scrutiny. Do not substitute its classification-specific formulation for the applicable speech doctrine. Primary text: https://www.law.cornell.edu/supremecourt/text/518/515
+- FCC v. Beach Communications, 508 U.S. 307, 313–315: inspect the presumption and conceivable-basis approach in conventional rational-basis review of economic and social classifications. Do not generalize it to every constitutional claim. Primary text: https://www.law.cornell.edu/supremecourt/text/508/307
+- Rendell-Baker v. Kohn, 457 U.S. 830: public funding alone did not make the private school's challenged personnel decisions state action. Identify this as a funding/nexus illustration, not a direct holding about federal status of public universities. Primary text: https://www.law.cornell.edu/supremecourt/text/457/830
+
+## Institutional immunity and statutory remedies
+
+1. Apply the controlling arm-of-state test to the full institutional structure. Under Kohn v. State Bar of California, 87 F.4th 1021 (en banc), examine State intent, State control, and overall treasury effects; do not reduce the financial factor to who would pay this particular judgment or control to daily executive supervision. Read the actual statute rather than inferring legal status from a governing board's name. Official opinion: https://cdn.ca9.uscourts.gov/datastore/opinions/2023/12/06/20-17316.pdf
+2. Keep the arm-of-state result separate from entity-liability elements, statutory immunity exceptions, and available remedies. Describe disability claims as requiring independent analysis, not as automatically viable regardless of immunity. Check the claim-specific Title II inquiry in United States v. Georgia, 546 U.S. 151, 159, and the distinct federal-funding framework for Section 504 under 42 U.S.C. § 2000d-7: https://www.law.cornell.edu/supct/html/04-1203.ZO.html and https://www.law.cornell.edu/uscode/text/42/2000d-7
+3. Identify the proper enforcement-connected officer for prospective federal relief rather than treating Ex parte Young as an exception for the State entity itself. Check Rule 25(d) only for succession to an already-asserted official-capacity claim; adding an officer requires its own amendment and service analysis. Primary texts: https://www.law.cornell.edu/supremecourt/text/209/123 and https://www.law.cornell.edu/rules/frcp/rule_25
+
+## Delegation and money pitfalls
+
+- Separate statutory authorization from constitutional validity: a policy with force of law remains subject to applicable constitutional limits.
+- Identify which legislature delegated authority before alleging usurpation: a state university's state-law authority is not automatically congressional delegation.
+- Verify funding composition instead of accepting an unsupported percentage, and distinguish institutional grants from student loans and aid used to pay tuition.
+- Keep funding-based statutory obligations separate from actor status; a funding condition can apply without converting the recipient into a federal agency.
+- Separate the plaintiff's intended use of damages from the judgment obligor and source of payment. Repaying federal debt with an award does not itself settle governmental identity, immunity, or recoverability.

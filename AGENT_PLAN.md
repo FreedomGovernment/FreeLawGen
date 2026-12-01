@@ -337,7 +337,7 @@ GitHub provides versioning, collaboration, and portability; it is not automatica
 
 ### Scarce frontier roles
 
-- GPT-5.6-sol / astar-attorney through the ChatGPT/Codex subscription: controlling legal posture, deadline and mandate analysis, difficult federal research, filing-readiness gate, and strongest-adversary review.
+- GPT-5.6-sol / freedom-attorney through the ChatGPT/Codex subscription: controlling legal posture, deadline and mandate analysis, difficult federal research, filing-readiness gate, and strongest-adversary review.
 - Grok 4.6 through OpenRouter: independent red team, architecture alternative, overflow, or non-legal specialist review where model diversity has measurable value.
 
 ### Feathering policy
@@ -358,7 +358,7 @@ Initial scarce-model budget policy:
 - Add another $10 tranche or paid agent only after the prior tranche produces a reviewed artifact that local models could not produce reliably, the role has a recurring queue, and the ledger shows that the allocation reduces—not multiplies—total cost.
 - Cache reusable source packets and legal-status packets locally. Never resend the entire case corpus merely because a remote model supports a large context window.
 
-Profile reconciliation gate: this planning session uses GPT-5.6-sol as astar-attorney, while the live `hermes profile list` still reports Gemma as the stored astar-attorney model. master-agent must decide whether GPT-5.6-sol is a session-only override or the persistent role default, apply any approved change through Hermes commands rather than hand-editing config, and verify the effective provider/model afterward. Until then, agents must report the actual model used per run rather than assume the profile label proves it.
+Profile reconciliation gate: this planning session uses GPT-5.6-sol as freedom-attorney, while the live `hermes profile list` still reports Gemma as the stored freedom-attorney model. master-agent must decide whether GPT-5.6-sol is a session-only override or the persistent role default, apply any approved change through Hermes commands rather than hand-editing config, and verify the effective provider/model afterward. Until then, agents must report the actual model used per run rather than assume the profile label proves it.
 
 master-agent should maintain per-profile and per-provider budgets, concurrency caps, fallback rules, and a reserve for court emergencies. Additional $10 agent allocations should be justified by a distinct durable role, measurable queue, and cheaper total cost—not merely by creating another persona.
 

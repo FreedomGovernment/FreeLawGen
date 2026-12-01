@@ -215,7 +215,7 @@ The judge controls proceedings and decides simulated legal issues. It:
 
 ### Party and supporting agents
 
-- `astar-attorney` and `red-team-attorney` present opposing positions; neither controls the court.
+- `freedom-attorney` and `red-team-attorney` present opposing positions; neither controls the court.
 - Legal-aid agents research and assemble packets but do not decide.
 - `astar-witness` and `red-team-witness` simulate bounded testimony from approved packets.
 - `freedom-jury` deliberates only after the judge supplies admitted evidence, final instructions, and a verdict form.
@@ -416,3 +416,18 @@ and _NC/C markers; locals are snake_case; everything lives in `namespace _`; eve
 starts with AStarship copyright, `#pragma once`, a `CRABS_*` guard, and `#if SEAM >= CRABS_*`
 gating.** The name tells you the kind, width, access level, and mutability — before you
 read the body.
+
+## Git Protocol
+
+- **Do NOT undelete files from git.** A deleted or renamed file was done so on
+  purpose — it wasn't supposed to be there, it got merged into another file, or
+  it wasn't named correctly. Fix the current files in place; do not try to
+  rescue or restore stale files from git history (no `git checkout -- <path>`,
+  `git restore <path>`, `git show <ref>:<path>` written back to disk, or
+  `git revert` to bring a deleted path back).
+- **Only `master-agent` and the Captain may modify git.** No other agent or
+  profile may run git write operations on a tracked repo — no `git commit`,
+  `git add`, `git push`, `git reset`, `git rebase`, `git merge`, `git rm`,
+  branch creation, force-push, or PR changes. Read-only inspection
+  (`git status`, `git log`, `git diff`, `git show`, `git ls-files`) is allowed
+  for anyone.

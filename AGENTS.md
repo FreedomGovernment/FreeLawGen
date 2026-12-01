@@ -189,3 +189,43 @@ and _NC/C markers; locals are snake_case; everything lives in `namespace _`; eve
 starts with AStarship copyright, `#pragma once`, a `CRABS_*` guard, and `#if SEAM >= CRABS_*`
 gating.** The name tells you the kind, width, access level, and mutability — before you
 read the body.
+
+## Git Protocol
+
+- **Do NOT undelete files from git.** A deleted or renamed file was done so on
+  purpose — it wasn't supposed to be there, it got merged into another file, or
+  it wasn't named correctly. Fix the current files in place; do not try to
+  rescue or restore stale files from git history (no `git checkout -- <path>`,
+  `git restore <path>`, `git show <ref>:<path>` written back to disk, or
+  `git revert` to bring a deleted path back).
+- **Only `master-agent` and the Captain may modify git.** No other agent or
+  profile may run git write operations on a tracked repo — no `git commit`,
+  `git add`, `git push`, `git reset`, `git rebase`, `git merge`, `git rm`,
+  branch creation, force-push, or PR changes. Read-only inspection
+  (`git status`, `git log`, `git diff`, `git show`, `git ls-files`) is allowed
+  for anyone.
+
+
+## SOUL.md PII Removal Before Publishing
+- Before any SOUL.md file is published or committed, all PII (personally identifiable information) and non-public data must be removed.
+- The following profiles' SOUL.md files are approved for publishing (have been scrubbed of PII):
+  - `freedom-attorney`
+  - `red-team-attorney`
+  - `freedom-legal-aid`
+  - `red-team-legal-aid`
+  - All judge profiles: `appeal-judge`, `appeal-clerk`, `district-judge`, `district-clerk`, `local-judge`, `local-clerk`, `supreme-judge`, `supreme-clerk`, `judge-claude`, `judge-gemini`, `judge-gemma`, `judge-gpt`, `judge-grok`, `judge-nemotron`
+- To scrub PII from a SOUL.md file:
+  1. Open the file and identify personal names, email addresses, and phone numbers.
+  2. Replace personal names with role descriptors (e.g., "the attorney", "the judge", "the clerk").
+  3. Remove or redact secrets and credentials (API keys, tokens). Do NOT remove source-available FreeLawGen/FreedomCourt architecture, paths, or configuration references — those are intended for publication.
+  4. Replace specific case details with generic descriptions.
+  5. Run `git diff` to verify only non-sensitive changes remain.
+  6. Add the scrubbed file to the Profiles/ directory (not the original `~/.hermes/profiles/`).
+- A scrubbed file must contain **no real-party names, institutional personnel names, judicial-officer names, docket numbers, case session IDs, or case-specific dates/venues**. Use role descriptors ("the plaintiff", "the institutional defendant", "the individual defendant", "the assigned judge") and placeholders such as `[REDACTED]` or `[DISTRICT NAME REDACTED]`.
+- FreeLawGen and FreedomCourt are **source-available**. Their architecture, agent roles, task-board/Kanban slugs, model-routing references, document-metadata schema, summarization (LoD) workflow, queue implementation, and internal paths are intended for publication and must remain. Do not genericize them.
+- **Closed-source IP must never appear** in a published SOUL.md. The operator maintains a private denylist of closed-source systems at `~/.hermes/private/soul-pub-denylist.md` (outside this repository). Consult it before naming any system or program; when in doubt, treat a system as closed-source and exclude it. Remove such references entirely and report them — do not genericize them into something that still hints at the system.
+- Every published SOUL.md must contain the standard `## Confidentiality` section restating these rules. Do not remove or weaken it; a profile is not publishable until the section is present.
+- Public brand/universe names (`FreeLawGen`, `FreedomCourt`, `Freedom Government`, `AStarEngineering`) and role names (attorney, legal-aid, clerk, judge) are intended for publication and may remain.
+- Never publish SOUL.md files directly from `~/.hermes/profiles/` — always use the scrubbed `Profiles/` copies.
+- If in doubt, consult the `freedom-attorney` or `freedom-legal-aid` scrub template before publishing new profiles.
+

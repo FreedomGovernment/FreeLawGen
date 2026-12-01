@@ -109,6 +109,29 @@ for (const title of ["SECOND AMENDED COMPLAINT", "RESPONSE TO COMPLAINT"]) {
   })
 }
 
+test("PDF page size is US Letter, not the converter locale default", async () => {
+  // Regression guard: without an explicit <w:pgSz> the DOCX->PDF converter falls
+  // back to its locale default (A4 outside the US), which is not a filing-size
+  // page for a US court. Read the page box from the PDF bytes so the check does
+  // not depend on pdfinfo, the rendering locale, or the converter version.
+  const directory = mkdtempSync(path.join(tmpdir(), "freelawgen-pagesize-"))
+  try {
+    const source = path.join(directory, "Fixture.md")
+    const output = path.join(directory, "Fixture.pdf")
+    writeFileSync(source, CAPTION_FIXTURE, { flag: "wx" })
+    await exportToPleadingPdf(source, output)
+    const bytes = readFileSync(output, "latin1")
+    const boxes = [...bytes.matchAll(/\/MediaBox\s*\[\s*0\s+0\s+([\d.]+)\s+([\d.]+)\s*\]/g)]
+    assert.ok(boxes.length > 0, "PDF must declare a MediaBox")
+    for (const [, width, height] of boxes) {
+      assert.equal(Number(width), 612, "US Letter page width is 612pt (8.5in)")
+      assert.equal(Number(height), 792, "US Letter page height is 792pt (11in)")
+    }
+  } finally {
+    rmSync(directory, { recursive: true, force: true })
+  }
+})
+
 test("PDF caption, party block, and jury demand render on separate lines", async () => {
   const directory = mkdtempSync(path.join(tmpdir(), "freelawgen-caption-"))
   try {
